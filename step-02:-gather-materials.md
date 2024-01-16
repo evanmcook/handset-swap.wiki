@@ -1,1 +1,1 @@
-step 01: gather materials
+step 02: gather materials
