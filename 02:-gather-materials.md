@@ -1,5 +1,6 @@
 02: gather materials. 
 
+Electronic Components from Vendor
 
 | Part Designator  | Component Value | Part Description | Mouser Link | Qty needed|
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
@@ -7,3 +8,13 @@
 | C1    | 0.47 uF  | 50V 20% Tantalum Capacitor | ------------- |1|
 | C2   | 0.1uF  | 35V 10% Tantalum Capacitor | ------------- |1|
 | SW1   | 6x5mm 250G (suggested)  | Push button | ------------- |1|
+| XLR-4 Connector   |  | Neutrik NC4FX | ------------- |1|
+
+
+Components, other
+
+| Part Designator  | Qty needed|
+| ------------- | ------------- 
+| Replacement PCB | 1|
+| Receiver and transmitter PCB | 2|
+| X AWG hookup wire | x inches |
