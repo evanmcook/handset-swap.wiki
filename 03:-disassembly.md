@@ -5,3 +5,7 @@ once the transmitter and receiver covers are removed, the center module will lif
 snip each internal wire at the stock PCB, as flush as possible with the solder joint. once internal wires are disconnected from the stock PCB, turn your attention to the transmitter cap. around the perimeter of the stock microphone element, there are 4 plastic stays. use the flush cutter to remove each of the 4 stays. then, gently pull the stock microphone element out of the plastic cup. discard the stock microphone element, then use flush cutters to remove the walls of of the plastic cup, leaving the transmitter cap as flat and clean of excess plastic as possible. set the transmitter cover, receiver cutter, receiver, and center module aside.
 
 using flush cutters, cut the TRRS plug off of the end of the phone cable. using the cutting jaws of a wire stripper, or a razor blade, carefully score the jacket of the phone cable to expose about 3/4" (2.5cm) of the 4 internal wires. be very careful not to nick or score the internal wires while cutting the exterior cable jacket. 
+
+using a Phillips-head screwdriver, remove the weighting block from the receiver side of the handset chassis. then, remove the two screws securing the stock PCB to the center module. Important: reserve these screw for re-assembly later. discard the stock PCB.
+
+your disassembly process is complete. move to the PCB population step.
