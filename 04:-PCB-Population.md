@@ -7,7 +7,9 @@ begin by populating and soldering the resistors R1, R2, and R3. their orientatio
 
 capacitors C1 and C2 are orientation dependent. the cathodes are labeled "LONG LEG" and with a **+** on the PCB. the tantalum capacitors also bear a marking of **+** on their chassis. solder the capacitors, minding the amount of capacitor lead. make sure the capacitor sits as close to the board as possible, or is able to bent slightly towards the surface of the PCB, so it does not obstruct clearance during final assembly.  
 
-finally, solder the push button, SW1. the sides of the buttons without leads should be oriented to the longer side of the replacement PCB. ensure the pushbutton is on the BOTTOM side of the PCB, and that the bottom of the chassis of the pus hbutton is flush with the PCB before soldering. the TOP of the replacement PCB says "other side pls" for this reason. 
+as you solder each component, visually confirm your solder joints are free of blemishes, then trim away the excess component leads using flush cutters.  
+
+finally, solder the push button, SW1. the sides of the buttons without leads should be oriented to the longer side of the replacement PCB. ensure the pushbutton is on the BOTTOM side of the PCB, and that the bottom of the chassis of the pushbutton is flush with the PCB before soldering. the TOP of the replacement PCB says "other side pls" for this reason. 
 
 
 ### receiver and transmitter PCBs
