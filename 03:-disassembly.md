@@ -8,17 +8,15 @@
 
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_04_disassembly.JPG" alt="snipping wires on the stock circuit board" width="25%" height="25%">
 
-to remove the transmitter and receiver covers , gently turn the caps counter-clockwise.
+to remove the transmitter and receiver covers , gently turn the caps counter-clockwise. once the transmitter and receiver covers are removed, the center module will lift away from the assembly, exposing the stock PCB and internal wiring.snip each internal wire at the stock PCB, as flush as possible with the solder joint. 
 
-once the transmitter and receiver covers are removed, the center module will lift away from the assembly, exposing the stock PCB and internal wiring.
+
+
+
+once internal wires are disconnected from the stock PCB, turn your attention to the transmitter cap.  
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_05_disassembly.JPG" alt="removing 4x stays on transmitter cap " width="25%" height="25%">
 
-
-snip each internal wire at the stock PCB, as flush as possible with the solder joint. 
-
-
-
-once internal wires are disconnected from the stock PCB, turn your attention to the transmitter cap. around the perimeter of the stock microphone element, there are 4 plastic stays. use the flush cutter to remove each of the 4 stays. then, gently pull the stock microphone element out of the plastic cup. discard the stock microphone element, then use flush cutters to remove the walls of of the plastic cup, leaving the transmitter cap as flat and clean of excess plastic as possible. 
+around the perimeter of the stock microphone element, there are 4 plastic stays. use the flush cutter to remove each of the 4 stays. then, gently pull the stock microphone element out of the plastic cup. discard the stock microphone element, then use flush cutters to remove the walls of of the plastic cup, leaving the transmitter cap as flat and clean of excess plastic as possible. 
 
 set the transmitter cover, receiver cutter, receiver, and center module aside.
 
