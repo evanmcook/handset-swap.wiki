@@ -6,12 +6,12 @@
 
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_03_disassembly.JPG" alt="internal view of the center module, with stock PCB and internal wiring exposed." width="25%" height="25%">
 
-<img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_04_disassembly.JPG" alt="snipping on the stock circuit board" width="25%" height="25%">
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_04_disassembly.JPG" alt="snipping wires on the stock circuit board" width="25%" height="25%">
 
 to remove the transmitter and receiver covers , gently turn the caps counter-clockwise.
 
 once the transmitter and receiver covers are removed, the center module will lift away from the assembly, exposing the stock PCB and internal wiring.
-
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_05_disassembly.JPG" alt="removing 4x stays on transmitter cap " width="25%" height="25%">
 
 
 snip each internal wire at the stock PCB, as flush as possible with the solder joint. 
