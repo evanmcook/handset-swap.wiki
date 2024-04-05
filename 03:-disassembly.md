@@ -24,6 +24,6 @@ set the transmitter cover, receiver cutter, receiver, and center module aside.
 
 using flush cutters, cut the TRRS plug off of the end of the phone cable. using the cutting jaws of a wire stripper, or a razor blade, carefully score the jacket of the phone cable to expose about 3/4" (2.5cm) of the 4 internal wires. be very careful not to nick or score the internal wires while cutting the exterior cable jacket. 
 
-using a Phillips-head screwdriver, remove the weighting block from the receiver side of the handset chassis. then, remove the two screws securing the stock PCB to the center module. Important: reserve these screw for re-assembly later. discard the stock PCB.
+using a Phillips-head screwdriver, remove the weighting block from the receiver side of the handset chassis (shown highlighted with a blue rectangle). then, remove the two screws securing the stock PCB to the center module. Important: reserve these screw for re-assembly later. discard the stock PCB.
 
 your disassembly process is complete. move to the PCB population step.
