@@ -5,7 +5,7 @@ all of the components will live on the **BOTTOM** surface of the replacement PCB
 
 begin by populating and soldering the resistors R1, R2, and R3. their orientation does not matter. however, please pay attention to ensure R1, R2, and R3 remain flush to the PCB to allow clearance for other components.
 
-capacitors C1 and C2 are orientation dependent. the cathodes are labeled "LONG LEG" and with a **+** on the PCB. the tantalum capacitors also bear a marking of **+** on their chassis. solder the capacitors, minding the amount of capacitor lead. C1 is 0.47uf, and is labeled **C1 .47u** on the board. make sure the capacitor sits as close to the board as possible, or is able to bent slightly towards the surface of the PCB, so it does not obstruct clearance during final assembly.  
+capacitors C1 and C2 are orientation dependent. the cathodes are labeled "LONG LEG" and with a **+** on the PCB. the tantalum capacitors also bear a marking of **+** on their chassis. solder the capacitors, minding the amount of capacitor lead. C1 is 0.47uf, and is labeled **C1 .47u** on the board. C2 is 0.1uf. make sure the capacitors sit as close to the board as possible, or is able to bent slightly towards the surface of the PCB, so it does not obstruct clearance during final assembly.  
 
 as you solder each component, visually confirm your solder joints are free of blemishes, then trim away the excess component leads using flush cutters.  
 
