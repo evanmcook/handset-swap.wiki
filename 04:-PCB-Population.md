@@ -25,7 +25,9 @@ finally, solder the push button, SW1. the sides of the buttons without leads sho
 ### receiver and transmitter PCBs
 
 
-<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_05_PCB_population.JPG" alt="final result of top PCB" width="20%" height="20%">
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_05_PCB_population.JPG" alt="final result of top PCB" width="20%" height="20%"> 
+
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_06_PCB_population.JPG" alt="receiver and transmitter PCB" width="20%" height="20%"> 
 
 the receiver and transmitter breakout PCBs do not have top or bottom orientation, given their simple purpose. make 2 assemblies.   
 first, slot the breakout PCBs over the metal tabs, gently press down, then solder. strip and tin 4 lengths of hookup wire, [figure out how long the hookup wire needs to be]
