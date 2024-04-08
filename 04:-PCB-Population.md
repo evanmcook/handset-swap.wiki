@@ -1,8 +1,13 @@
 ### replacement PCB
 
-<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_01_PCB_population_IMG_8005.JPG" alt="bottom and top of replacement PCB" width="20%" height="20%">
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_01_PCB_population.JPG" alt="bottom and top of replacement PCB" width="20%" height="20%">
 
-<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_02_PCB_population_IMG_8005.JPG" alt="bottom and top of replacement PCB" width="20%" height="20%">
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_02_PCB_population.JPG" alt="orientation of pushbutton" width="20%" height="20%">
+
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_03_PCB_population.JPG" alt="trimming leads of components once soldered" width="20%" height="20%">
+
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_04_PCB_population.JPG" alt="final result of bottom PCB" width="20%" height="20%">
+
 
 locate the replacement PCB. the replacement PCB is marked with the outline of a phone handset on the **top.** the replacement PCB has graphics of a golfer, graphics of two CRT monitors, and the words "DESIGNED WITH KiCad" on the **bottom.**
 
@@ -18,6 +23,9 @@ finally, solder the push button, SW1. the sides of the buttons without leads sho
 
 
 ### receiver and transmitter PCBs
+
+
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/04_PCB/04_05_PCB_population.JPG" alt="final result of top PCB" width="20%" height="20%">
 
 the receiver and transmitter breakout PCBs do not have top or bottom orientation, given their simple purpose. make 2 assemblies.   
 first, slot the breakout PCBs over the metal tabs, gently press down, then solder. strip and tin 4 lengths of hookup wire, [figure out how long the hookup wire needs to be]
