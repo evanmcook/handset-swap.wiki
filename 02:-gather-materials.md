@@ -1,5 +1,8 @@
 02: gather materials. 
 
+the handset that i choose to use is a Native Union Pop Phone Retro Handset.  
+they can be found on ebay for good prices. _**the spirit of this project is to upcycle unwanted/overlooked electronics**_. please don't create needless waste, thanks.
+
 Electronic Components from Vendor
 
 | Part Designator  | Component Value | Part Description | Mouser Link | Qty needed|
