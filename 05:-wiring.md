@@ -23,3 +23,4 @@ it helps if you use an XLR-4 M to hold the connector steady while you solder. it
 ### soldering wires to the replacement PCB
 
 there is screenprinting on the bottom edge of the replacement PCB that reads "p2 p1 p4 p3". this is the pinout for the XLR-4 connector on the other side of the cable. if your pinout is as described above, you will solder red, green, yellow, white from left to right.
+
