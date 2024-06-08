@@ -32,5 +32,5 @@ finally, solder the push button, SW1. the sides of the buttons without leads sho
 the receiver and transmitter breakout PCBs do not have top or bottom orientation, given their simple purpose. make 2 assemblies.   
 first, slot the breakout PCBs over the metal tabs, gently press down, then solder. strip and tin 4 lengths of hookup wire, [figure out how long the hookup wire needs to be]
 
-for both assemblies, ensure the wire is soldered so that when the transmitter or receiver grill is facing up, the wire is facing towards you. 
+for both assemblies, ensure the wire is soldered so that when the transmitter or receiver grill is facing up, the wire is facing towards you. begin with a minimum of 78mm of wire soldered to the earpiece, and 90mm of wire soldered to the mouthpiece. you may be able to trim these wires down once you begin final assembly. 
 
