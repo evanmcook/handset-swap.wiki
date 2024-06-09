@@ -31,3 +31,5 @@ using flush cutters, cut the TRRS plug off of the end of the phone cable. using 
 using a Phillips-head screwdriver, remove the weighting block from the receiver side of the handset chassis (shown highlighted with a blue rectangle). then, remove the two screws (highlighted in gold rectangles) securing the stock PCB to the center module. Important: reserve these screw for re-assembly later. discard the stock PCB.
 
 your disassembly process is complete. move to the PCB population step.
+
+[move to disassembly step](https://github.com/evanmcook/handset-swap/wiki/03:-disassembly)
