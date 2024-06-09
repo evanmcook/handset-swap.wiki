@@ -28,3 +28,4 @@ do not trim the internal wires that come from the coiled cable in to the chassis
 
 ### positioning the mouthpiece and wire management
 
+[move to final installation step](https://github.com/evanmcook/handset-swap/wiki/06:-final-installation)
