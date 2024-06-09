@@ -5,7 +5,7 @@ they can be found on ebay for good prices. _**the spirit of this project is to u
 
 Electronic Components from Vendor
 
-| Part Designator  | Component Value | Part Description | Mouser Link | Qty needed|
+| Part Designator  | Component Value | Part Description | Vendor Link | Qty needed|
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | R1, R2, R3 | 270 ohm  | 1/4W 5% Carbon Film Resistor | ------------- | 3|
 | C1    | 0.47 uF  | 50V 20% Tantalum Capacitor | ------------- |1|
