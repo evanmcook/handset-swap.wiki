@@ -21,4 +21,4 @@ Components, other
 | ------------- | ------------- 
 | Replacement PCB | 1|
 | Receiver and transmitter PCB | 2|
-| X AWG hookup wire | x inches |
+| 22 AWG hookup wire | ~18 inches |
