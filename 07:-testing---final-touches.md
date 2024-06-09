@@ -3,3 +3,5 @@ ensure that the intercom beltpack or base station you are using has the listen v
 hold the handset away from your ear, and depress the talk button. if there is no feedback, tap on the mouthpiece microphone. ideally, your testing partner will hear your transmission. release the talk button.
 
 once you have set a listen level that is agreeable, listen for your testing partner on the earpiece.
+
+if your testing partner reports that you are quiet on the line, ensure that there are an adequate number of holes drilled in the mouthpiece cover of your handset. because the mouthpiece cover is not designed with the replacement transmitter in mind, you may need to re-drill in order to allow more sound to pass through the plastic grille.
