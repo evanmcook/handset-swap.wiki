@@ -26,3 +26,5 @@ there is screenprinting on the bottom edge of the replacement PCB that reads "p2
 
 do not trim the internal wires that come from the coiled cable in to the chassis of the phone. doing so disables the builder from reconnecting to the replacement PCB.
 
+### positioning the mouthpiece and wire management
+
