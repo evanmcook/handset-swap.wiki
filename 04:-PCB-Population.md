@@ -35,3 +35,5 @@ the receiver and transmitter breakout PCBs do not have top or bottom orientation
 first, slot the breakout PCBs over the metal tabs, gently press down, then solder. strip and tin 4 lengths of hookup wire. begin with a minimum of 78mm of wire soldered to the earpiece, and 90mm of wire soldered to the mouthpiece. you may be able to trim these wires down once you begin final assembly. 
 
 for both assemblies, ensure the wire is soldered so that when the transmitter or receiver grill is facing up, the wire is facing towards you. 
+
+[move to wiring step](https://github.com/evanmcook/handset-swap/wiki/05:-wiring)
