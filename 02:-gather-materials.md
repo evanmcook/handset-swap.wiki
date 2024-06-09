@@ -7,12 +7,12 @@ Electronic Components from Vendor
 
 | Part Designator  | Component Value | Part Description | Vendor Link | Qty needed|
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| R1, R2, R3 | 270 ohm  | 1/4W 5% Carbon Film Resistor | ------------- | 3|
-| C1    | 0.47 uF  | 50V 20% Tantalum Capacitor | ------------- |1|
-| C2   | 0.1uF  | 35V 10% Tantalum Capacitor | ------------- |1|
-| SW1   | 6x5mm 250G (suggested)  | Push button | ------------- |1|
+| R1, R2, R3 | 270 ohm  | 1/4W 5% Carbon Film Resistor | [Yageo part @ Mouser](https://www.mouser.com/ProductDetail/YAGEO/CFR-25JR-52-270R?qs=lfEcNZWccVlIAtSbvxuQyg%3D%3D) | 3|
+| C1    | 0.47 uF  | 50V 20% Tantalum Capacitor | [Kyocera part @ Mouser](https://mou.sr/4bRx8mf) |1|
+| C2   | 0.1uF  | 35V 10% Tantalum Capacitor | [Kyocera part @ Mouser](https://mou.sr/3KFP3QM) |1|
+| SW1   | 6x5mm 250G (suggested)  | Push button | [E-switch part @ Mouser](https://mou.sr/3Ky2l1Q) |1|
 | XLR-4 Connector   |  | Neutrik NC4FX or equivalent 4 pin XLR | [NC4FXX @ Markertek](https://www.markertek.com/product/nc4fxx-bag/neutrik-nc4fxx-bag-4-pole-female-black-metal-housing-and-silver-contacts) |1|
-| Receiver + Transmitter   | 150 ohm transducer  | SD150 | ------------- |2|
+| Receiver + Transmitter   | 150 ohm transducer  | SD150 | [SD-150 Receivers @ ebay, ships from shenzhen](https://www.ebay.com/itm/223524386831?var=522275869991) |2|
 
 
 Components, other
