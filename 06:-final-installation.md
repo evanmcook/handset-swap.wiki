@@ -5,3 +5,6 @@ once all the electronic assemblies are soldered, use the PCB screws to attach th
 before closing the pushbutton section of the chassis on to the larger half of the handset, ensure you are not pinching wires, and that your wires are of adequate length to facilitate installation. there is a risk of snapping wires if the assembly is pushed together carelessly. 
 
 seal the earpiece first, and then ensure clearance between the mouthpiece and mouthpiece cover. the mouthpiece transmitter may shake inside the emptied enclosure. you can fill the void with gaffers tape, hot glue, or foam.
+
+it is advised to drill holes in the mouthpiece grille. 
+
