@@ -6,5 +6,8 @@ before closing the pushbutton section of the chassis on to the larger half of th
 
 seal the earpiece first, and then ensure clearance between the mouthpiece and mouthpiece cover. the mouthpiece transmitter may shake inside the emptied enclosure. you can fill the void with gaffers tape, hot glue, or foam.
 
-it is advised to drill holes in the mouthpiece grille. 
+it is advised to drill holes in the mouthpiece grille, as the stock single hole is often insufficient for adequate signal to reach the transmitter.
+
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/07_finals/07_01_holes.JPG" alt="drill extra holes in the mouthpiece grille." width="20%" height="20%">
+
 
