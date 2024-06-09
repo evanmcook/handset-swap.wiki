@@ -32,4 +32,4 @@ using a Phillips-head screwdriver, remove the weighting block from the receiver 
 
 your disassembly process is complete. move to the PCB population step.
 
-[move to disassembly step](https://github.com/evanmcook/handset-swap/wiki/03:-disassembly)
+[move to PCB population step](https://github.com/evanmcook/handset-swap/wiki/04:-PCB-Population)
