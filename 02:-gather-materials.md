@@ -19,8 +19,8 @@ Components, other
 
 | Part Designator  | Qty needed|
 | ------------- | ------------- 
-| Replacement PCB | 1|
-| Receiver and transmitter PCB | 2|
+| [Replacement PCB](https://github.com/evanmcook/handset-swap/blob/main/pcbs/main%20replacement%20PCB/handsetSwap1-0.zip) | 1|
+| [Receiver and transmitter PCB](https://github.com/evanmcook/handset-swap/blob/main/pcbs/receiver%20and%20transmitter%20PCB/swapBreakout0-4.zip) | 2|
 | 22 AWG hookup wire | ~18 inches |
 
 [move to disassembly step](https://github.com/evanmcook/handset-swap/wiki/03:-disassembly)
