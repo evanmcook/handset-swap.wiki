@@ -7,7 +7,7 @@
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_03_disassembly.JPG" alt="internal view of the center module, with stock PCB and internal wiring exposed." width="20%" height="20%">
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_04_disassembly.JPG" alt="snipping wires on the stock circuit board" width="20%" height="20%">
 
-to remove the transmitter and receiver covers , gently turn the caps counter-clockwise. once the transmitter and receiver covers are removed, the center module will lift away from the assembly, exposing the stock PCB and internal wiring.snip each internal wire at the stock PCB, as flush as possible with the solder joint. 
+to remove the transmitter and receiver covers, gently turn the caps counter-clockwise. once the transmitter and receiver covers are removed, the center module will lift away from the assembly, exposing the stock PCB and internal wiring. snip each internal wire at the stock PCB, as flush as possible with the solder joint. 
 
 
 
@@ -28,7 +28,7 @@ set the transmitter cover, receiver cutter, receiver, and center module aside.
 
 using flush cutters, cut the TRRS plug off of the end of the phone cable. using the cutting jaws of a wire stripper, or a razor blade, carefully score the jacket of the phone cable to expose about 3/4" (2.5cm) of the 4 internal wires. be very careful not to nick or score the internal wires while cutting the exterior cable jacket. 
 
-using a Phillips-head screwdriver, remove the weighting block from the receiver side of the handset chassis (shown highlighted with a blue rectangle). then, remove the two screws (highlighted in gold rectangles) securing the stock PCB to the center module. Important: reserve these screw for re-assembly later. discard the stock PCB.
+using a Phillips-head screwdriver, remove the weighting block from the receiver side of the handset chassis (shown highlighted with a blue rectangle). then, remove the two screws (highlighted in gold rectangles) securing the stock PCB to the center module. `important:` reserve these screws and the white zip tie for re-assembly later. discard the stock PCB.
 
 your disassembly process is complete. move to the PCB population step.
 
