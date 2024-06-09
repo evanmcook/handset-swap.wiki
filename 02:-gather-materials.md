@@ -11,7 +11,7 @@ Electronic Components from Vendor
 | C1    | 0.47 uF  | 50V 20% Tantalum Capacitor | ------------- |1|
 | C2   | 0.1uF  | 35V 10% Tantalum Capacitor | ------------- |1|
 | SW1   | 6x5mm 250G (suggested)  | Push button | ------------- |1|
-| XLR-4 Connector   |  | Neutrik NC4FX | ------------- |1|
+| XLR-4 Connector   |  | Neutrik NC4FX or equivalent 4 pin XLR | [NC4FXX @ Markertek](https://www.markertek.com/product/nc4fxx-bag/neutrik-nc4fxx-bag-4-pole-female-black-metal-housing-and-silver-contacts) |1|
 | Receiver + Transmitter   | 150 ohm transducer  | SD150 | ------------- |2|
 
 
