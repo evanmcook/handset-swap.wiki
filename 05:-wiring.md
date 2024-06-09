@@ -28,4 +28,13 @@ do not trim the internal wires that come from the coiled cable in to the chassis
 
 ### positioning the mouthpiece and wire management
 
+because the phone is being modified to serve an alternate purpose from its original design, some compromises will need to be made. for example, the replacement transmitter element in the mouthpiece is significantly larger than the transmitter in the original assembly. because the wiring for the XLR-4 connector routes through the same space that the transmitter element occupies, the transmitter element may be off-center in the chassis. this is perfectly acceptable– however!  
+
+please pay attention to the height of the new transmitter element. sealing the transmitter portion of the chassis with the modified mouthpiece grille when the new transmitter element is not seated adequately deep in the chassis can cause the mouthpiece grille to shatter, or the chassis to snap. if either happens, the mechanical fastening of the mouthpiece grille will be rendered unusable. this breakage is not easily repairable.
+
+the wiring between the new transmitter element and the XLR-4 connector route through the same half-circle channel to reach the PCB. it's best to start with too much 22 AWG hookup wire between the transmitter element and the PCB, do a test fit of the pushbutton module, mark how much hookup wire you need, trim to length, and then solder. it is best to avoid opening and closing the chassis once the wiring is complete.
+
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/05_wiring/05_wiring.JPG" alt="the mouthpiece is off-center here" width="20%" height="20%">
+
+
 [move to final installation step](https://github.com/evanmcook/handset-swap/wiki/06:-final-installation)
