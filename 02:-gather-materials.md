@@ -22,3 +22,5 @@ Components, other
 | Replacement PCB | 1|
 | Receiver and transmitter PCB | 2|
 | 22 AWG hookup wire | ~18 inches |
+
+[move to disassembly step](https://github.com/evanmcook/handset-swap/wiki/03:-disassembly)
