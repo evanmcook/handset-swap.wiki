@@ -11,3 +11,4 @@ it is advised to drill holes in the mouthpiece grille, as the stock single hole 
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/07_finals/07_01_holes.JPG" alt="drill extra holes in the mouthpiece grille." width="20%" height="20%">
 
 
+[move to testing and final touches](https://github.com/evanmcook/handset-swap/wiki/07:-testing-&-final-touches)
