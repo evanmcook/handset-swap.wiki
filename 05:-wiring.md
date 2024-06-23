@@ -32,7 +32,8 @@ because the phone is being modified to serve an alternate purpose from its origi
 
 please pay attention to the height of the new transmitter element. sealing the transmitter portion of the chassis with the modified mouthpiece grille when the new transmitter element is not seated adequately deep in the chassis can cause the mouthpiece grille to shatter, or the chassis to snap. if either happens, the mechanical fastening of the mouthpiece grille will be rendered unusable. this breakage is not easily repairable.
 
-the wiring between the new transmitter element and the XLR-4 connector route through the same half-circle channel to reach the PCB. it's best to start with too much 22 AWG hookup wire between the transmitter element and the PCB, do a test fit of the pushbutton module, mark how much hookup wire you need, trim to length, and then solder. it is best to avoid opening and closing the chassis once the wiring is complete.
+the wiring between the new transmitter element and the XLR-4 connector route through the same half-circle channel to reach the PCB. it's best to start with too much 22 AWG hookup wire between the transmitter element and the PCB, do a test fit of the pushbutton module, mark how much hookup wire you need, trim to length, and then solder. it is best to avoid opening and closing the chassis once the wiring is complete.  use the zip tie saved from the disassembly step to provide strain relief to all 6 wires at the transmitter end of the PCB.  
+
 
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/05_wiring/05_wiring.JPG" alt="the mouthpiece is off-center here" width="20%" height="20%">
 
