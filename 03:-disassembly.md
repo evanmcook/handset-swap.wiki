@@ -7,7 +7,7 @@
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_03_disassembly.JPG" alt="internal view of the center module, with stock PCB and internal wiring exposed." width="20%" height="20%">
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_04_disassembly.JPG" alt="snipping wires on the stock circuit board" width="20%" height="20%">
 
-to remove the transmitter and receiver covers, gently turn the caps counter-clockwise. once the transmitter and receiver covers are removed, the center module will lift away from the assembly, exposing the stock PCB and internal wiring. snip each internal wire at the stock PCB, as flush as possible with the solder joint. 
+to remove the transmitter and receiver covers, gently turn the caps counter-clockwise. once the transmitter and receiver covers are removed, the center module will lift away from the assembly, exposing the stock PCB and internal wiring. snip each internal wire at the stock PCB, as flush as possible with the solder joint. ensure that you save the zip tie for cable strain relief later in the process.  
 
 
 
