@@ -40,6 +40,11 @@ there is screenprinting on the bottom edge of the replacement PCB that reads "p2
 | p1 | green | 2 |  
 | p4 | yellow | 3 |  
 | p3 | white | 4 |  
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/05_wiring/05_PCB_wiring.JPG" alt="the mouthpiece is off-center here" width="20%" height="20%">
+
+
+
+
 
 do not trim the internal wires that come from the coiled cable in to the chassis of the phone. doing so disables the builder from reconnecting to the replacement PCB.
 
