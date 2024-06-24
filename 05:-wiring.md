@@ -7,12 +7,18 @@
 
 the pinout i choose to use is:
 
+
+
+### `XLR-4 Wiring Table`
+
 | Wire Color  | XLR-4 Pin | Circuit Purpose
 | ------------- | ------------- | ------------- |
 | green | 1| transmitter/mic + |
 | red | 2|  transmitter/mic - |
 | white| 3| receiver/ear + |
 | yellow| 4 | receiver/ear - |  
+
+***
 
 `HAVE YOU CHECKED TO ENSURE YOU HAVE THE BOOT ON THE CABLE BEFORE YOU SOLDER?`
 
@@ -22,7 +28,18 @@ it helps if you use an XLR-4 M to hold the connector steady while you solder. it
 
 ### soldering wires to the replacement PCB
 
-there is screenprinting on the bottom edge of the replacement PCB that reads "p2 p1 p4 p3". this is the pinout for the XLR-4 connector on the other side of the cable. if your pinout is as described above, you will solder **red, green, yellow, white** from left to right. please note that the XLR-4 pins are not in numerical order on the PCB, and this soldering order `DIFFERS` from the schedule above.
+there is screenprinting on the bottom edge of the replacement PCB that reads "p2 p1 p4 p3". this is the pinout for the XLR-4 connector on the other side of the cable. if your pinout is color coded identical to the `XLR-4 Wiring Table` above, you will solder **red, green, yellow, white** from left to right.  
+  
+*please note that the XLR-4 pins are not in numerical order on the PCB*, and this soldering order `DIFFERS` from the XLR-4 Wiring Table above.  
+
+### `PCB Wiring Table`
+
+| label on board |wire color   | order to solder to board |
+| ------------- | ------------- | ------------- | 
+| p2 | red  | 1 |  
+| p1 | green | 2 |  
+| p4 | yellow | 3 |  
+| p3 | white | 4 |  
 
 do not trim the internal wires that come from the coiled cable in to the chassis of the phone. doing so disables the builder from reconnecting to the replacement PCB.
 
