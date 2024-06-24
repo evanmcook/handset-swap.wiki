@@ -26,6 +26,10 @@ ensure the leads are exactly the length of the solder cup, so your solder joints
 it helps if you use an XLR-4 M to hold the connector steady while you solder. it is best to find the Neutrik assembly guide for your chosen XLR connector.  
  [for example, the NC4FX connector guide suggests 18mm exposed cable and 4mm stripped copper.](https://www.covid.com/catalog/documents/NC3MX-BAG-assembly.pdf)
 
+### mounting the replacement PCB to the chassis  
+
+before soldering any wiring to the replacement PCB, mount the replacement PCB to the chassis using the screws saved from the disassembly step. slowly tighten the screws, checking that the plastic push button cover inside the chassis still has free range of motion. it is possible that the screws will not be tightened to be flush to the PCB. this is fine. the priority is to ensure that the push button can both engage and debounce to disengage. take time to ensure that the push button cover has travel, then proceed.
+
 ### soldering wires to the replacement PCB
 
 there is screenprinting on the bottom edge of the replacement PCB that reads "p2 p1 p4 p3". this is the pinout for the XLR-4 connector on the other side of the cable. if your pinout is color coded identical to the `XLR-4 Wiring Table` above, you will solder **red, green, yellow, white** from left to right.  
