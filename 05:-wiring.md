@@ -18,6 +18,15 @@ the pinout i choose to use is:
 | white| 3| receiver/ear + |
 | yellow| 4 | receiver/ear - |  
 
+you might also encounter 
+
+| Wire Color  | XLR-4 Pin | Circuit Purpose
+| ------------- | ------------- | ------------- |
+| clear | 1| transmitter/mic + |
+| pink | 2|  transmitter/mic - |
+| white| 3| receiver/ear + |
+| translucent yellow| 4 | receiver/ear - |  
+
 ***
 
 `HAVE YOU CHECKED TO ENSURE YOU HAVE THE BOOT ON THE CABLE BEFORE YOU SOLDER?`
@@ -44,7 +53,17 @@ there is screenprinting on the bottom edge of the replacement PCB that reads "p2
 | p1 | green | 2 |  
 | p4 | yellow | 3 |  
 | p3 | white | 4 |  
-<img src="https://github.com/evanmcook/handset-swap/blob/main/images/05_wiring/05_PCB_wiring.JPG" alt="the mouthpiece is off-center here" width="20%" height="20%">
+<img src="https://github.com/evanmcook/handset-swap/blob/main/images/05_wiring/05_PCB_wiring.JPG" alt="the mouthpiece is off-center here" width="20%" height="20%">  
+
+
+you might also encounter
+
+| label on board |wire color   | order to solder to board |
+| ------------- | ------------- | ------------- | 
+| p2 | pink  | 1 |  
+| p1 | clear | 2 |  
+| p4 | translucent yellow | 3 |  
+| p3 |  white | 4 |  
 
 
 
