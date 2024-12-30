@@ -1,4 +1,4 @@
-
+open images in new tab to view at full size
 
 <img src="https://github.com/evanmcook/handset-swap/blob/main/images/03_01_disassembly..JPG" alt="a red phone. to remove transmitter and receiver caps, twist counterclockwise." width="20%" height="20%">
 
