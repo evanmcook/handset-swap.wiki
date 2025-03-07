@@ -1,7 +1,10 @@
 02: gather materials. 
 
 the handset that i choose to use is a Native Union Pop Phone Retro Handset.  
-they can be found on ebay for good prices. _**the spirit of this project is to upcycle unwanted/overlooked electronics**_. please don't create needless waste, thanks.
+they can be found on ebay for good prices. _**the spirit of this project is to upcycle unwanted/overlooked electronics**_. please don't create needless waste, thanks.  
+
+considerations when choosing a handset:  
+the Native Union Pop Phone Retro Handset line features a soft-touch silicone-like coating on the chassis of many colorways. it seems like the pigments used for the red phones has a tendency to become sticky with age. the best approach this guide-writer has found is using a mixture of baking soda and small amount of water, mixed into a paste, and rubbed onto the surface of the red phone. work the paste uniformly on the chassis, let stand for a minute or so, and remove with a barely-wet cloth.
 
 Electronic Components from Vendor
 
