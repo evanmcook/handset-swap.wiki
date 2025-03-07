@@ -30,6 +30,8 @@ using flush cutters, cut the TRRS plug off of the end of the phone cable. using 
 
 using a Phillips-head screwdriver, remove the weighting block from the receiver side of the handset chassis (shown highlighted with a blue rectangle). then, remove the two screws (highlighted in gold rectangles) securing the stock PCB to the center module. `important:` reserve these screws and the white zip tie for re-assembly later. discard the stock PCB.
 
+the stock receiver element usually has a foam pad on the back of the plastic chassis. carefully peel the foam pad off of the back of the chassis and use a small amount of wood glue or craft glue to adhere the foam pad on the replacement receiver. this foam prevents the receiver from rattling around inside the chassis. the stock receiver is not re-used because the dimensions of the metal leads varies extremely, and removing the solder from the stock receiver leads is tedious for most builders.
+
 your disassembly process is complete. move to the PCB population step.
 
 [move to PCB population step](https://github.com/evanmcook/handset-swap/wiki/04:-PCB-Population)
