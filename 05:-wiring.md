@@ -33,7 +33,7 @@ you might also encounter
 
 ensure the leads are exactly the length of the solder cup, so your solder joints are neat and there is no chance of shorting between pins.  
 it helps if you use an XLR-4 M to hold the connector steady while you solder. it is best to find the Neutrik assembly guide for your chosen XLR connector.  
- [for example, the NC4FX connector guide suggests 18mm exposed cable and 4mm stripped copper.](https://www.covid.com/catalog/documents/NC3MX-BAG-assembly.pdf)
+ [for example, the NC4FX connector guide suggests 18mm exposed cable and 4mm stripped copper.](https://cdn-docs.av-iq.com/instructions/NC4FX-BAG-assembly.pdf)
 
 ### mounting the replacement PCB to the chassis  
 
